@@ -25,16 +25,16 @@ The core functionality of the API. An image is sent to the endpoint, and the mod
 
 A side-by-side view showing the training script running in the console while the parameters, metrics, and resulting model are automatically logged to the MLflow UI in real-time.
 
-![MLflow Demo GIF](MLFlow.gif)
+![MLflow Demo GIF](MLFlow.png)
 
 ## Technology Stack
 
 | Category              | Technology                                                                                                |
 | --------------------- | --------------------------------------------------------------------------------------------------------- |
-| **Model & Vision**    | <img src="https://raw.githubusercontent.com/ultralytics/assets/main/logo-social.png" width="120"> (YOLOv8) &nbsp;&nbsp; <img src="https://opencv.org/wp-content/uploads/2023/04/opencv-logo-white.png" width="90"> |
+| **Model & Vision**    | <img src="https://raw.githubusercontent.com/ultralytics/assets/main/logo-social.png" width="120"> (YOLOv8) &nbsp;&nbsp; <img src="https://opencv.org/wp-content/uploads/2023/04/opencv-logo-white.png" width="90"> (OpenCV) |
 | **API Backend**       | <img src="https://fastapi.tiangolo.com/img/logo-margin/logo-teal.png" width="100">                             |
 | **Deployment**        | <img src="https://www.docker.com/wp-content/uploads/2022/03/Moby-logo.png" width="100">                       |
-| **Experiment Tracking** | <img src="https://mlflow.org/docs/latest/_static/MLflow-logo-final-black.png" width="120">               |
+| **Experiment Tracking** | <img src="https://mlflow.org/docs/latest/_static/MLflow-logo-final-black.png" width="120"> (MLFlow)               |
 
 ## Setup and Usage
 
