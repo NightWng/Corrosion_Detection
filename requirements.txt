@@ -1,0 +1,9 @@
+ultralytics
+torch
+torchvision
+fastapi
+uvicorn[standard]
+python-multipart
+opencv-python
+mlflow
+python-dotenv
