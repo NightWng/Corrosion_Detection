@@ -11,7 +11,7 @@ This manual process, while critical, is a significant bottleneck. I believe AI a
 2.  **Read and interpret contextual information** like GWD markings to auto-locate the anomaly.
 3.  **Correlate these visual findings** with raw ILI scan data to provide a rapid, accurate, and data-driven validation of pipeline integrity threats.
 
-Since proprietary ILI and field inspection data are not publicly available, I built this corrosion detector using a public dataset as a tangible first step. It demonstrates the core technical capabilities required to build the larger, more ambitious solution.
+Since proprietary ILI and field inspection data are not publicly available, I built this corrosion detector using a public dataset as a tangible first step. It demonstrates the core technical capabilities required to build the larger, more ambitious solution. Check out the deep dive here: https://youtu.be/6m8xX5XZqwQ
 
 ## Live Demonstrations
 
